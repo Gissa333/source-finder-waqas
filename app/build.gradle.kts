@@ -24,9 +24,9 @@ android {
     defaultConfig {
         applicationId = "com.waqas.sourcefinder"
         minSdk = 24
-        targetSdk = 36
-        versionCode = 2
-        versionName = "1.1.0"
+        targetSdk = 35
+        versionCode = 3
+        versionName = "1.1.1"
     }
     // مفتاح توقيع ثابت واحد لكل الإصدارات؛ يُمرَّر من بيئة البناء
     // أو أسرار GitHub Actions فقط، ولا يوضع في المستودع العام.

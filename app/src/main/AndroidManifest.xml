@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- إلزامي: بدونه يُعامل targetSdk كـ1 فيرفض أندرويد الحديث التثبيت. -->
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="35" />
     <!-- الإنترنت للبحث وعرض النتائج داخل التطبيق؛ اختيار الصورة عبر منتقي النظام. -->
     <uses-permission android:name="android.permission.INTERNET" />
     <application
